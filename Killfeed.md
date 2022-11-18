@@ -22,5 +22,3 @@ SETTING | DESCRIPTION |
 "LocalBackgroundColor" | Local player background color
 
 ![](https://i.imgur.com/6SxSduW.png)
-
-Alternatively you can choose to import any existen HUD killfeed to the Recording HUD, chekout how to do that [HERE](https://github.com/Hypnootize/TF2-Recording-HUD/wiki/How-to-import-a-custom-HUDs-killfeed)
