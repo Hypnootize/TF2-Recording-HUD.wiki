@@ -6,4 +6,4 @@ Custom fonts are used for both damage and killfeed text and can be enabled by na
 
 Once you uncomment a font line to activate it make sure to then comment, by adding a `//`, every line that was previously uncommented.
 
-![](https://i.imgur.com/2l5jBvH.png)
+![2l5jBvH](https://github.com/user-attachments/assets/f4fa9e34-ebc9-4b9c-a751-7ec790aed675)
