@@ -6,4 +6,4 @@ Features 28 pre-installed fonts, Killfeed and Damage numbers customization and i
 
 Use the right navigation bar to learn more about the customizations!
 
-![](https://i.imgur.com/SvbpTtd.png)
+![SvbpTtd](https://github.com/user-attachments/assets/30278e24-9594-49d6-9d0a-cc949e7e41a5)
